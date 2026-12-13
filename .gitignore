@@ -1,0 +1,17 @@
+# Visual Studio build & IDE artifacts
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.suo
+*.sdf
+*.opensdf
+*.user
+*.ipch
+*.tlog
+*.log
